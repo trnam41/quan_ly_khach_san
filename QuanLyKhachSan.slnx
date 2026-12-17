@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="QuanLyKhachSan.Business/QuanLyKhachSan.Business.csproj" />
+  <Project Path="QuanLyKhachSan.DataAccess/QuanLyKhachSan.DataAccess.csproj" />
+  <Project Path="WinFormsApp1/QuanLyKhachSan.View.csproj" />
+</Solution>
